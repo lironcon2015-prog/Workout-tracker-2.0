@@ -43,7 +43,7 @@ python3 -m http.server 8000
 ```
 ואז Playwright מול `http://localhost:8000` — לוודא שאין שגיאות קונסולה,
 שהיצירות נטענות, שהנגינה מתקדמת ושמצב "המתן לי" מתקדם תו-אחר-תו.
-כרומיום נמצא ב-`/opt/pw-browsers/chromium-1194/chrome-linux/chrome`.
+כרומיום נמצא ב-`/opt/pw-browsers/chromium`.
 
 ## שפה
 
